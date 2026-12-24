@@ -16,6 +16,14 @@
 
 Use the F3Z to bring the linked assembly and its parts into Fusion. Use the four F3D files to open the parts individually, or the STEP file to inspect the assembled geometry in another CAD viewer.
 
+## Print preparation for the X1 Carbon
+
+The Rover Team's Bambu Lab X1 Carbon has a 256 × 256 × 256 mm build volume. The 400 × 140 mm base and lid each need a split for flat printing. The 140 × 140 mm end panels fit on the build plate as drawn. [Bambu Lab specifications](https://public-cdn.bambulab.com/store/X1-Carbon%20tech%20specs.pdf#page=1)
+
+The working Fusion base now has a center seam across the floor and both walls, giving two halves with nominal 200 × 140 mm footprints. The CAD downloads above are the 27 November revision. Export the updated base after confirming both bodies in Fusion.
+
+The next CAD changes are to add bolt-on splice plates at the base seam, split and join the lid, and add the end-panel attachments and internal mounts. Check the final piece layouts in the slicer before printing.
+
 ## Airflow and cable routing
 
 The planned airflow goes from the vented intake past the Arduino and breadboard, through the heatsink area, and out the fan end. The gold power resistor is the planned heat load. The metal temperature probe hangs in the air near the heatsink to measure air temperature.
