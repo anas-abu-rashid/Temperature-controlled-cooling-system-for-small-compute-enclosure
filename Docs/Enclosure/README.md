@@ -1,6 +1,6 @@
 # Cooling enclosure CAD
 
-**27 November 2026.** The Fusion assembly contains the base, vented intake plate, fan end panel, and removable lid. The assembled shell is approximately **400 × 140 × 146 mm** (length × width × height).
+The Fusion assembly contains the base, vented intake plate, fan end panel, and removable lid. The assembled shell is approximately **400 × 140 × 146 mm** (length × width × height). The external splice plates bring the overall width to 148 mm at the center seam.
 
 ![Cooling enclosure from the fan end, with the lid in place and both cable notches visible](images/assembly-exhaust-end.png)
 
@@ -8,10 +8,10 @@
 
 | Part | Model details | Editable Fusion file | Image |
 | --- | --- | --- | --- |
-| Enclosure base | 400 × 140 mm assembled footprint, split into two 200 × 140 mm halves with two bolt-on splice plates. The floor and side walls are nominally 3 mm thick, with two 6 × 6 mm cable notches on one wall. | [Split base F3D](cad/enclosure-base.f3d) | [Left seam](images/base-splice-plate-left.png) · [Right seam](images/base-splice-plate-right.png) |
-| Fan end panel | 140 × 140 × 3 mm, Ø116 mm exhaust opening, four Ø4.5 mm mounting holes | [F3D](cad/fan-end-panel.f3d) | [Fan panel](images/fan-end-panel.png) |
-| Intake plate | 140 × 140 × 3 mm, sixteen 50 × 12 mm vents in two columns of eight | [F3D](cad/intake-plate.f3d) | [Intake plate](images/intake-plate.png) |
-| Removable lid | 400 × 140 × 3 mm plate | [F3D](cad/removable-lid.f3d) | [Lid](images/removable-lid.png) |
+| Enclosure base | Two 200 × 140 mm halves, two bolt-on splice plates, eight end-panel tabs and lid mounting in progress. The floor and side walls are nominally 3 mm thick, with two 6 × 6 mm cable notches on one wall. | [Split base F3D](cad/enclosure-base.f3d) | [Base](images/enclosure-base.png) · [Intake-side mounts](images/base-mounts-from-intake.png) · [Fan-side mounts](images/base-mounts-from-fan.png) |
+| Fan end panel | 140 × 140 × 3 mm, Ø116 mm exhaust opening, four Ø4.5 mm fan mounting holes and four Ø3.5 mm enclosure mounting holes | [F3D](cad/fan-end-panel.f3d) | [Fan panel](images/fan-end-panel.png) |
+| Intake plate | 140 × 140 × 3 mm, sixteen 50 × 12 mm vents and four Ø3.5 mm enclosure mounting holes | [F3D](cad/intake-plate.f3d) | [Intake plate](images/intake-plate.png) |
+| Removable lid | Two 200 × 140 × 3 mm halves with a 100 × 60 × 4 mm underside joining strip and four Ø3.5 mm seam holes | [F3D](cad/removable-lid.f3d) | [Top](images/removable-lid.png) · [Underside](images/split-lid-underside.png) |
 | Cooling enclosure assembly | All four parts in their saved positions | [Fusion archive](cad/cooling-enclosure-assembly.f3z) · [STEP](cad/cooling-enclosure-assembly.step) | [Exhaust end](images/assembly-exhaust-end.png) · [Intake end](images/assembly-intake-end.png) · [Lid off](images/assembly-lid-off.png) |
 
 Use the F3Z to bring the linked assembly and its parts into Fusion. Use the four F3D files to open the parts individually, or the STEP file to inspect the assembled geometry in another CAD viewer.
@@ -20,9 +20,13 @@ Use the F3Z to bring the linked assembly and its parts into Fusion. Use the four
 
 The Rover Team's Bambu Lab X1 Carbon has a 256 × 256 × 256 mm build volume. The 400 × 140 mm base and lid each need a split for flat printing. The 140 × 140 mm end panels fit on the build plate as drawn. [Bambu Lab specifications](https://public-cdn.bambulab.com/store/X1-Carbon%20tech%20specs.pdf#page=1)
 
-The split base F3D contains four solid bodies. Two 60 × 40 × 4 mm plates bridge the center seam on the outside walls. Each plate has four Ø3.5 mm bolt holes with matching cuts through the wall, two per base half. The assembly exports and assembly views show the 27 November revision.
+The split base F3D contains four solid bodies. Two 60 × 40 × 4 mm plates bridge the center seam on the outside walls. Each plate has four Ø3.5 mm bolt holes with matching cuts through the wall, two per base half. The older seam close-ups show the [left splice plate](images/base-splice-plate-left.png) and [right splice plate](images/base-splice-plate-right.png).
 
-The next CAD changes are to split and join the lid and add the end-panel attachments and internal mounts. Check the final piece layouts in the slicer before printing.
+## Lid mounting progress
+
+The assembly STEP contains three vertical Ø3.5 mm corner holes in the base. Both intake corners and one fan corner have modeled holes. Finish the fourth corner and add matching lid holes before checking the fastener fit. The four holes currently visible on top of the lid fasten the center joining strip.
+
+Finish the internal mounts and verify the final piece layouts in the slicer before printing.
 
 ## Airflow and cable routing
 
