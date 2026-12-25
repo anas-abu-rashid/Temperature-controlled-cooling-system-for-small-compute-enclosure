@@ -8,7 +8,7 @@ The Fusion assembly contains the base, vented intake plate, fan end panel, and r
 
 | Part | Model details | Editable Fusion file | Image |
 | --- | --- | --- | --- |
-| Enclosure base | Two 200 × 140 mm halves, two bolt-on splice plates, eight end-panel tabs and lid mounting in progress. The floor and side walls are nominally 3 mm thick, with two 6 × 6 mm cable notches on one wall. | [Split base F3D](cad/enclosure-base.f3d) | [Base](images/enclosure-base.png) · [Intake-side mounts](images/base-mounts-from-intake.png) · [Fan-side mounts](images/base-mounts-from-fan.png) |
+| Enclosure base | Two 200 × 140 mm halves, two bolt-on splice plates, eight end-panel tabs and four lid mounting blocks. The floor and side walls are nominally 3 mm thick, with two 6 × 6 mm cable notches on one wall. | [Split base F3D](cad/enclosure-base.f3d) | [Base](images/enclosure-base.png) · [Four lid mounts](images/assembly-lid-off.png) · [Intake-side mounts](images/base-mounts-from-intake.png) · [Fan-side mounts](images/base-mounts-from-fan.png) |
 | Fan end panel | 140 × 140 × 3 mm, Ø116 mm exhaust opening, four Ø4.5 mm fan mounting holes and four Ø3.5 mm enclosure mounting holes | [F3D](cad/fan-end-panel.f3d) | [Fan panel](images/fan-end-panel.png) |
 | Intake plate | 140 × 140 × 3 mm, sixteen 50 × 12 mm vents and four Ø3.5 mm enclosure mounting holes | [F3D](cad/intake-plate.f3d) | [Intake plate](images/intake-plate.png) |
 | Removable lid | Two 200 × 140 × 3 mm halves with a 100 × 60 × 4 mm underside joining strip and four Ø3.5 mm seam holes | [F3D](cad/removable-lid.f3d) | [Top](images/removable-lid.png) · [Underside](images/split-lid-underside.png) |
@@ -24,7 +24,7 @@ The split base F3D contains four solid bodies. Two 60 × 40 × 4 mm plates bridg
 
 ## Lid mounting progress
 
-The assembly STEP contains three vertical Ø3.5 mm corner holes in the base. Both intake corners and one fan corner have modeled holes. Finish the fourth corner and add matching lid holes before checking the fastener fit. The four holes currently visible on top of the lid fasten the center joining strip.
+The assembly STEP contains four vertical Ø3.5 mm corner holes in the base, with centers 30 mm from the respective ends. The lid still needs matching corner holes before the fastener fit check. The four holes currently visible on top of the lid fasten the center joining strip.
 
 Finish the internal mounts and verify the final piece layouts in the slicer before printing.
 
