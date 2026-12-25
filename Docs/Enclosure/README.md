@@ -1,6 +1,6 @@
 # Cooling enclosure CAD
 
-The Fusion assembly contains the base, vented intake plate, fan end panel, and removable lid. The assembled shell is approximately **400 × 140 × 146 mm** (length × width × height). The external splice plates bring the overall width to 148 mm at the center seam.
+The Fusion assembly contains the base, vented intake plate, fan end panel, removable lid, Uno carrier, breadboard tray, and heatsink cradle. The assembled shell is approximately **400 × 140 × 146 mm** (length × width × height). The external splice plates bring the overall width to 148 mm at the center seam.
 
 ![Cooling enclosure from the fan end, with the lid in place and both cable notches visible](images/assembly-exhaust-end.png)
 
@@ -11,10 +11,12 @@ The Fusion assembly contains the base, vented intake plate, fan end panel, and r
 | Enclosure base | Two 200 × 140 mm halves, two bolt-on splice plates, eight end-panel tabs and four lid mounting blocks. The floor and side walls are nominally 3 mm thick, with two 6 × 6 mm cable notches on one wall. | [Split base F3D](cad/enclosure-base.f3d) | [Base](images/enclosure-base.png) · [Four lid mounts](images/assembly-lid-off.png) · [Intake-side mounts](images/base-mounts-from-intake.png) · [Fan-side mounts](images/base-mounts-from-fan.png) |
 | Fan end panel | 140 × 140 × 3 mm, Ø116 mm exhaust opening, four Ø4.5 mm fan mounting holes and four Ø3.5 mm enclosure mounting holes | [F3D](cad/fan-end-panel.f3d) | [Fan panel](images/fan-end-panel.png) |
 | Intake plate | 140 × 140 × 3 mm, sixteen 50 × 12 mm vents and four Ø3.5 mm enclosure mounting holes | [F3D](cad/intake-plate.f3d) | [Intake plate](images/intake-plate.png) |
-| Removable lid | Two 200 × 140 × 3 mm halves with a 100 × 60 × 4 mm underside joining strip and four Ø3.5 mm seam holes | [F3D](cad/removable-lid.f3d) | [Top](images/removable-lid.png) · [Underside](images/split-lid-underside.png) |
-| Cooling enclosure assembly | All four parts in their saved positions | [Fusion archive](cad/cooling-enclosure-assembly.f3z) · [STEP](cad/cooling-enclosure-assembly.step) | [Exhaust end](images/assembly-exhaust-end.png) · [Intake end](images/assembly-intake-end.png) · [Lid off](images/assembly-lid-off.png) |
+| Removable lid | Two 200 × 140 × 3 mm halves with a 100 × 60 × 4 mm underside joining strip, four Ø3.5 mm seam holes, and four Ø3.5 mm corner mounting holes | [F3D](cad/removable-lid.f3d) | [Top](images/removable-lid.png) · [Underside](images/split-lid-underside.png) |
+| Cooling enclosure assembly | Seven linked components in their installed positions | [Fusion archive](cad/cooling-enclosure-assembly.f3z) · [STEP](cad/cooling-enclosure-assembly.step) | [Exhaust end](images/assembly-exhaust-end.png) · [Intake end](images/assembly-intake-end.png) · [Lid off](images/assembly-lid-off.png) · [Mounts from the intake](images/assembly-mounts-intake-end.png) |
 
-Use the F3Z to bring the linked assembly and its parts into Fusion. Use the four F3D files to open the parts individually, or the STEP file to inspect the assembled geometry in another CAD viewer.
+Use the F3Z to bring the linked assembly and all seven parts into Fusion. Use the F3D files to open parts individually, or the STEP file to inspect the assembled geometry in another CAD viewer.
+
+[Dimensioned assembly layout drawing](assembly-drawing.pdf)
 
 ## Print preparation for the X1 Carbon
 
@@ -22,11 +24,11 @@ The Rover Team's Bambu Lab X1 Carbon has a 256 × 256 × 256 mm build volume. Th
 
 The split base F3D contains four solid bodies. Two 60 × 40 × 4 mm plates bridge the center seam on the outside walls. Each plate has four Ø3.5 mm bolt holes with matching cuts through the wall, two per base half. The older seam close-ups show the [left splice plate](images/base-splice-plate-left.png) and [right splice plate](images/base-splice-plate-right.png).
 
-## Lid mounting progress
+## Lid mounting
 
-The assembly STEP contains four vertical Ø3.5 mm corner holes in the base, with centers 30 mm from the respective ends. The lid still needs matching corner holes before the fastener fit check. The four holes currently visible on top of the lid fasten the center joining strip.
+The four Ø3.5 mm lid corner holes match the corresponding base mounting holes. Their centers are 30 mm from the short ends. Four additional holes fasten the center joining strip.
 
-Finish the internal mounts and verify the final piece layouts in the slicer before printing.
+Check the final part layouts in the slicer and the corner fasteners during the physical dry fit.
 
 ## Internal mounting layout
 
@@ -34,7 +36,7 @@ The ELEGOO UNO R3 sits on the intake half beside the cable-notch wall, with the 
 
 The adjacent **100 × 64 mm** tray has an **88 × 58 mm** pocket and four low corner stops so the kit’s half-size breadboard can lift out. The two carrier footprints have 2 mm between them in the floor layout. Check the physical breadboard fit before securing the tray to the floor. [Tray F3D](cad/breadboard-tray.f3d) · [Tray STL](cad/breadboard-tray.stl) · [Tray view](images/breadboard-tray.png)
 
-The fan-half sketch shows the measured **100 × 60 mm** heatsink and the separate **52 × 27 mm** uxcell **25 W, 30 Ω** power resistor footprint. The **116 × 84 × 2 mm** metal cradle has four **4 × 14 mm** slots for two adjustable straps and four Ø3.5 mm mounting holes on a **72 × 102 mm** rectangle. The base sketch shows the mating hole centers for a dry-fit check. [Cradle F3D](cad/heatsink-strap-cradle.f3d) · [Metal cut profile DXF](cad/heatsink-strap-cradle.dxf) · [Cradle view](images/heatsink-strap-cradle.png)
+The fan-half sketch shows the measured **100 × 60 mm** heatsink and the separate **52 × 27 mm** uxcell **25 W, 30 Ω** power resistor footprint. The **116 × 84 × 2 mm** metal cradle has four **4 × 14 mm** slots for two adjustable straps and four Ø3.5 mm mounting holes on a **72 × 102 mm** rectangle. The base sketch shows the mating hole centers for a dry-fit check. The assembly models a provisional 6 mm gap beneath the cradle for metal spacers. [Cradle F3D](cad/heatsink-strap-cradle.f3d) · [Metal cut profile DXF](cad/heatsink-strap-cradle.dxf) · [Cradle view](images/heatsink-strap-cradle.png)
 
 The resistor's two Ø3.5 mm flange holes are measured at about 27 mm diagonally. Check the photo-derived offsets with the [full-size resistor fit-check sheet](resistor-hole-fit-check.pdf). Physical fit, final resistor attachment and clearance under the lid are pending.
 
@@ -48,7 +50,7 @@ Both cable notches open at the top edge so the cables can be laid in with the li
 
 ## Checks before fabrication and testing
 
-- The fan panel is recessed about 3 mm in the saved assembly. Check that this leaves enough room for the physical fan and its mounting hardware. The intake plate sits flush.
+- The fan panel now seats against its tabs after a 3 mm outward adjustment. Its bolt centers still align. Fusion reported no remaining interference between modeled parts. Check physical fan, heatsink, resistor, fasteners, and lid clearance during the unpowered dry fit.
 - Verify that the actual USB and power cables fit the notches under the lid. Decide how the lid, end panels, boards, heatsink, and probe will be secured.
 - Confirm the fabrication method and material for the 400 mm base and lid. Dry-fit the parts and confirm the fan draws air in through the intake and out through the fan panel.
 - Verify the resistor and supply ratings before powering the heat load. Run the enclosed prototype and record air temperature and fan response under load.
