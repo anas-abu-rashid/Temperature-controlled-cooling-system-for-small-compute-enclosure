@@ -30,9 +30,11 @@ Finish the internal mounts and verify the final piece layouts in the slicer befo
 
 ## Internal mounting layout
 
-The ELEGOO UNO R3 sits on the intake half beside the cable-notch wall, with the USB connector facing the intake. The adjacent **100 × 64 mm** tray has an **88 × 58 mm** pocket and four low corner stops so the breadboard can lift out. Its size is based on the half-size breadboard visible in the bench photos. Test the fit with the physical board before securing the tray to the floor. [Tray F3D](cad/breadboard-tray.f3d) · [Tray STL](cad/breadboard-tray.stl) · [Tray view](images/breadboard-tray.png)
+The ELEGOO UNO R3 sits on the intake half beside the cable-notch wall, with the USB connector facing the intake. Its removable **76 × 60 × 4 mm** carrier has four Ø3.5 mm clearance holes for M3 standoff screws and underside head recesses. The CAD uses the Arduino UNO R3 reference pattern and the hole arrangement visible in the ELEGOO kit photo. Check the exact board and fasteners before fabrication. [Arduino mechanical drawing](https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf#page=10) · [Uno mount F3D](cad/uno-r3-mount.f3d) · [Uno mount STL](cad/uno-r3-mount.stl) · [Uno mount view](images/uno-r3-mount.png)
 
-The fan-half sketch shows the measured **100 × 60 mm** heatsink and the separate **52 × 27 mm** orange resistor footprint. Their relative placement is provisional until the mounting holes or bracket are measured.
+The adjacent **100 × 64 mm** tray has an **88 × 58 mm** pocket and four low corner stops so the kit’s half-size breadboard can lift out. The two carrier footprints have 2 mm between them in the floor layout. Check the physical breadboard fit before securing the tray to the floor. [Tray F3D](cad/breadboard-tray.f3d) · [Tray STL](cad/breadboard-tray.stl) · [Tray view](images/breadboard-tray.png)
+
+The fan-half sketch shows the measured **100 × 60 mm** heatsink and the separate **52 × 27 mm** uxcell **25 W, 30 Ω** power resistor footprint. The listing identifies two Ø3.5 mm resistor mounting holes. The resistor hole spacing and heatsink attachment points are needed to finish the bracket.
 
 [Top view of the internal layout](images/internal-mount-layout.png)
 
