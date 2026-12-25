@@ -8,7 +8,7 @@
 
 | Part | Model details | Editable Fusion file | Image |
 | --- | --- | --- | --- |
-| Enclosure base | 400 × 140 mm footprint, 3 mm nominal floor and side walls, two 6 × 6 mm cable notches on one wall | [F3D](cad/enclosure-base.f3d) | [Base](images/enclosure-base.png) |
+| Enclosure base | 400 × 140 mm assembled footprint, now split into two 200 × 140 mm halves. The floor and side walls are nominally 3 mm thick, with two 6 × 6 mm cable notches on one wall. | [Split base F3D](cad/enclosure-base.f3d) | [Original base](images/enclosure-base.png) |
 | Fan end panel | 140 × 140 × 3 mm, Ø116 mm exhaust opening, four Ø4.5 mm mounting holes | [F3D](cad/fan-end-panel.f3d) | [Fan panel](images/fan-end-panel.png) |
 | Intake plate | 140 × 140 × 3 mm, sixteen 50 × 12 mm vents in two columns of eight | [F3D](cad/intake-plate.f3d) | [Intake plate](images/intake-plate.png) |
 | Removable lid | 400 × 140 × 3 mm plate | [F3D](cad/removable-lid.f3d) | [Lid](images/removable-lid.png) |
@@ -20,7 +20,7 @@ Use the F3Z to bring the linked assembly and its parts into Fusion. Use the four
 
 The Rover Team's Bambu Lab X1 Carbon has a 256 × 256 × 256 mm build volume. The 400 × 140 mm base and lid each need a split for flat printing. The 140 × 140 mm end panels fit on the build plate as drawn. [Bambu Lab specifications](https://public-cdn.bambulab.com/store/X1-Carbon%20tech%20specs.pdf#page=1)
 
-The working Fusion base now has a center seam across the floor and both walls, giving two halves with nominal 200 × 140 mm footprints. The CAD downloads above are the 27 November revision. Export the updated base after confirming both bodies in Fusion.
+The split base F3D contains the center seam across the floor and both walls. The assembly archives and images show the 27 November revision.
 
 The next CAD changes are to add bolt-on splice plates at the base seam, split and join the lid, and add the end-panel attachments and internal mounts. Check the final piece layouts in the slicer before printing.
 
