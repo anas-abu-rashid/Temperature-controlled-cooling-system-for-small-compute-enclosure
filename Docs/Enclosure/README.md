@@ -34,7 +34,9 @@ The ELEGOO UNO R3 sits on the intake half beside the cable-notch wall, with the 
 
 The adjacent **100 × 64 mm** tray has an **88 × 58 mm** pocket and four low corner stops so the kit’s half-size breadboard can lift out. The two carrier footprints have 2 mm between them in the floor layout. Check the physical breadboard fit before securing the tray to the floor. [Tray F3D](cad/breadboard-tray.f3d) · [Tray STL](cad/breadboard-tray.stl) · [Tray view](images/breadboard-tray.png)
 
-The fan-half sketch shows the measured **100 × 60 mm** heatsink and the separate **52 × 27 mm** uxcell **25 W, 30 Ω** power resistor footprint. The listing identifies two Ø3.5 mm resistor mounting holes. The resistor hole spacing and heatsink attachment points are needed to finish the bracket.
+The fan-half sketch shows the measured **100 × 60 mm** heatsink and the separate **52 × 27 mm** uxcell **25 W, 30 Ω** power resistor footprint. The **116 × 84 × 2 mm** metal cradle has four **4 × 14 mm** slots for two adjustable straps and four Ø3.5 mm mounting holes on a **72 × 102 mm** rectangle. The base sketch shows the mating hole centers for a dry-fit check. [Cradle F3D](cad/heatsink-strap-cradle.f3d) · [Metal cut profile DXF](cad/heatsink-strap-cradle.dxf) · [Cradle view](images/heatsink-strap-cradle.png)
+
+The resistor's two Ø3.5 mm flange holes are measured at about 27 mm diagonally. Check the photo-derived offsets with the [full-size resistor fit-check sheet](resistor-hole-fit-check.pdf). Physical fit, final resistor attachment and clearance under the lid are pending.
 
 [Top view of the internal layout](images/internal-mount-layout.png)
 
