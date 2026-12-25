@@ -22,13 +22,15 @@ Use the F3Z to bring the linked assembly and all seven parts into Fusion. Use th
 
 The Rover Team's Bambu Lab X1 Carbon has a 256 × 256 × 256 mm build volume. The 400 × 140 mm base and lid each need a split for flat printing. The 140 × 140 mm end panels fit on the build plate as drawn. [Bambu Lab specifications](https://public-cdn.bambulab.com/store/X1-Carbon%20tech%20specs.pdf#page=1)
 
+Bambu Studio sliced all 11 individual pieces on the X1 Carbon profile. Both **200 × 140 × 143 mm** base halves fit with supports and a 5 mm outer brim. [Printable STL files and slicer check](print/README.md)
+
 The split base F3D contains four solid bodies. Two 60 × 40 × 4 mm plates bridge the center seam on the outside walls. Each plate has four Ø3.5 mm bolt holes with matching cuts through the wall, two per base half. The older seam close-ups show the [left splice plate](images/base-splice-plate-left.png) and [right splice plate](images/base-splice-plate-right.png).
 
 ## Lid mounting
 
 The four Ø3.5 mm lid corner holes match the corresponding base mounting holes. Their centers are 30 mm from the short ends. Four additional holes fasten the center joining strip.
 
-Check the final part layouts in the slicer and the corner fasteners during the physical dry fit.
+Check the corner fasteners during the physical dry fit.
 
 ## Internal mounting layout
 
