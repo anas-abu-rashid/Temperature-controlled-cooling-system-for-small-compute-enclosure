@@ -16,7 +16,7 @@ Bambu Studio **02.09.02.65** sliced all **11 printable pieces**, one part per pl
 | [uno-r3-mount.stl](printable-stl/uno-r3-mount.stl) | 60 × 76 × 4 | Sliced |
 | [vented-intake-panel.stl](printable-stl/vented-intake-panel.stl) | 140 × 140 × 3 | Sliced |
 
-The print pack includes one Bambu Studio 3MF project per plate. Confirm the physical printer’s nozzle, build plate, and filament, then reslice using that setup. Follow printing with a physical dry fit.
+The [Bambu Studio projects](bambu-studio-3mf/) contain one part per plate. Open the [fan end panel project](bambu-studio-3mf/fan-end-panel.3mf) first. Confirm the printer’s nozzle and build plate, select the loaded filament, and reslice before printing. A separate Generic PETG slice estimated 22.0 g for the fan end panel and 668.2 g for the full set. Check the fan screw alignment on the first print.
 
 The heatsink strap cradle is intended for metal fabrication. Use the DXF cut profile in the metal-cradle folder of the print pack.
 
