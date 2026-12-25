@@ -28,6 +28,12 @@ The assembly STEP contains four vertical Ø3.5 mm corner holes in the base, with
 
 Finish the internal mounts and verify the final piece layouts in the slicer before printing.
 
+## Internal mounting layout
+
+The base includes three editable floor sketches for the hardware layout. The ELEGOO UNO R3 sits on the intake half beside the cable-notch wall, with the USB connector facing the intake. The adjacent breadboard space reserves up to 166 × 58 mm. The fan half reserves 100 × 100 mm for the heatsink. The breadboard and heatsink outlines are space allowances. Measure the actual parts and fastener positions before modeling the mounts.
+
+[Top view of the internal layout](images/internal-mount-layout.png)
+
 ## Airflow and cable routing
 
 The planned airflow goes from the vented intake past the Arduino and breadboard, through the heatsink area, and out the fan end. The gold power resistor is the planned heat load. The metal temperature probe hangs in the air near the heatsink to measure air temperature.
