@@ -30,7 +30,9 @@ Finish the internal mounts and verify the final piece layouts in the slicer befo
 
 ## Internal mounting layout
 
-The base includes three editable floor sketches for the hardware layout. The ELEGOO UNO R3 sits on the intake half beside the cable-notch wall, with the USB connector facing the intake. The adjacent breadboard space reserves up to 166 × 58 mm. The fan half reserves 100 × 100 mm for the heatsink. The breadboard and heatsink outlines are space allowances. Measure the actual parts and fastener positions before modeling the mounts.
+The ELEGOO UNO R3 sits on the intake half beside the cable-notch wall, with the USB connector facing the intake. The adjacent **100 × 64 mm** tray has an **88 × 58 mm** pocket and four low corner stops so the breadboard can lift out. Its size is based on the half-size breadboard visible in the bench photos. Test the fit with the physical board before securing the tray to the floor. [Tray F3D](cad/breadboard-tray.f3d) · [Tray STL](cad/breadboard-tray.stl) · [Tray view](images/breadboard-tray.png)
+
+The fan-half sketch shows the measured **100 × 60 mm** heatsink and the separate **52 × 27 mm** orange resistor footprint. Their relative placement is provisional until the mounting holes or bracket are measured.
 
 [Top view of the internal layout](images/internal-mount-layout.png)
 
